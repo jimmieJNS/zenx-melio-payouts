@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Melio Payouts manager: settings, local payment-intent records,
  * vendor mapping and audit for the Melio B2B Payouts API integration
@@ -23,7 +24,7 @@
  */
 class ZenxMelioManager
 {
-    public const VERSION = 'v1.3.8';
+    public const VERSION = 'v1.3.9';
 
     public static function tables(): array
     {

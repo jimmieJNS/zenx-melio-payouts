@@ -141,3 +141,8 @@ honeypot + timing + per-IP rate limit; authenticator-app MFA required
 for every admin (email/exempt stripped, forced enrollment, challenge
 every login) once MFA is switched on — installer never flips MFA, see
 INSTRUCTIONS.md for the safe enrollment sequence.
+
+
+## v1.3.9 (2026-12-30)
+
+- Direct-access guards: opening a plugin PHP file by its web address now shows "Illegal Access" instead of a server error.

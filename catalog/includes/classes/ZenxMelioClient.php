@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /** Melio B2B Payouts API client (v1.3.8).
  * Production hard-blocked unless environment=production,
  * allow_live_payments=1, and saved key is a live key.

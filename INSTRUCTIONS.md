@@ -157,3 +157,8 @@ Melio-Entity-Id"). Every other call keeps the header.
   time, confirming login + register/POS before the next; remove or
   convert service accounts — there are no exempt accounts. Status and
   these steps are also in Settings > Admin security (MFA).
+
+
+## v1.3.9 (2026-12-30)
+
+- Direct-access guards: opening a plugin PHP file by its web address now shows "Illegal Access" instead of a server error.

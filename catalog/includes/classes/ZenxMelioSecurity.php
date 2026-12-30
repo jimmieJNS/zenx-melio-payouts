@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Melio Payouts admin-security compliance (Melio UI requirements
  * sections 2 and 3): NIST-style admin passwords, bot protection on the

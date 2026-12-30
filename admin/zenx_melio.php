@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && !is_file('includes/application_top.php')) { die('Illegal Access'); }
 /**
  * Tools > zenX Melio Payouts: pay Zen Books vendor bills through the
  * Melio B2B Payouts API (platform account: entity onboarding, Sonar

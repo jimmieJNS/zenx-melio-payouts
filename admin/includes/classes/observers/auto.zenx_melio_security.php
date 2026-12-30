@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Melio Payouts admin security observer (Melio UI requirements
  * 2.1-2.5 passwords/bot protection, 3.1-3.3 MFA).

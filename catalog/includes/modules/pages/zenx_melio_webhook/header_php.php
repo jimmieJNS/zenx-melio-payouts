@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * Melio webhook receiver. Standard Webhooks signed deliveries only.
  * Returns 503 until a webhook secret is saved in admin Settings, so
